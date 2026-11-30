@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="在雨夜便利店里走动、观察和接待顾客。">
+<title>午夜便利店</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="world.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<header><h1>午夜便利店</h1><div><span id="date">11 月 30 日</span><strong id="time">00:00</strong></div></header>
+<div id="visual" class="stage">
+<canvas id="store" tabindex="-1" width="384" height="240" aria-label="俯视像素便利店"></canvas>
+<div class="prompt" id="objective" aria-live="polite"></div>
+<div class="curtain" id="intro"><button id="start" type="button">开始值班</button></div>
+<section class="dialogue" id="dialogue" aria-labelledby="title" hidden>
+<div id="label"></div><h2 id="title" tabindex="-1"></h2>
+<div id="copy"></div><div id="choices"></div>
+</section>
+</div>
+<div class="controls">
+<div class="pad" aria-label="移动">
+<button type="button" data-move="arrowleft" aria-label="向左">←</button><button type="button" data-move="arrowup" aria-label="向上">↑</button><button type="button" data-move="arrowdown" aria-label="向下">↓</button><button type="button" data-move="arrowright" aria-label="向右">→</button>
+</div>
+<span class="hint">WASD / 方向键移动 · E 交互</span>
+<button id="interact" type="button" disabled>交互</button>
+<button id="reset" type="button" hidden>重新开始</button>
+</div>
+<details id="notebook" hidden><summary>线索 <span id="count"></span></summary><ul id="notes"></ul></details>
+<noscript>请启用 JavaScript 以游玩。</noscript>
+</main>
+</body>
+</html>
